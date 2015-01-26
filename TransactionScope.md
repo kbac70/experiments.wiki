@@ -40,7 +40,7 @@ To effectively use the TransactionScope perform the following actions:
     }
   ...
 ```
-- You are done :-)
+- You are done :smiley: 
 
 We have used it with the spring native caching annotations which are made available since v3.1 of the spring framework. 
 
