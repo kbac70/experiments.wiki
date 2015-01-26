@@ -1,0 +1,1 @@
+Spring Extensions is a library of various classes and utilities extending the spring framework.
