@@ -1,0 +1,1 @@
+When experimenting with application throttling I came across the [leaky bucket](https://en.wikipedia.org/wiki/Leaky_bucket) as a meter algorithm and thought of implementing it.
