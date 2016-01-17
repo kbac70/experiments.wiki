@@ -3,11 +3,11 @@ When experimenting with application throttling I came across the [leaky bucket](
 The throttle package comes already pre-configured but allows plenty of freedom for those who want to customise it.
 
 To use the algo simply employ **Meter.java** as follows:
-* ensure access to the long lived meter instance e.g. by instantiating it within an execution context
+* Ensure access to the long lived meter instance e.g. by instantiating it within an execution context
 ```java
     Meter meter = new Meter();
 ```
-* pass identifying key and specify maximum number of requests allowed for it
+* Pass identifying key and specify maximum number of requests allowed for it
 ```java
     Map.Entry<String, Long> requestLimits = ...
     if (meter.shouldThrottle(requestsLimits.getKey(), requestsLimits.getValue())) {
@@ -16,7 +16,7 @@ To use the algo simply employ **Meter.java** as follows:
         // it may continue
     }
 ```
-* you are done
+* You are done :smiley:
 
 For all configuration options check unit tests and java doc provided.
 
