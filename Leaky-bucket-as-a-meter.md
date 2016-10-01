@@ -12,9 +12,9 @@ To use the algo simply employ **Meter.java** as follows:
     // ...
     Map.Entry<String, Long> requestLimits = ...
     final String REQUEST_ID = requestLimits.getKey();
-    final Long REQUEST_LIMIT = requestsLimits.getValue(); 
+    final Long MAX_REQUEST_COUNT = requestsLimits.getValue(); 
     // ...
-    if (meter.shouldThrottle(REQUEST_ID, REQUEST_LIMIT)) {
+    if (meter.shouldThrottle(REQUEST_ID, MAX_REQUEST_COUNT)) {
         // it should be stopped
     } else {
         // it may continue
